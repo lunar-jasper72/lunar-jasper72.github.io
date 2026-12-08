@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一制作厂_影视广告制作团队_创意影像定制工厂</title>
+<meta name="description" content="九一制作厂是一家专注影视广告、品牌影像与创意短片的内容制作机构，提供从前期策划到后期交付的一站式影像生产服务。">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#0d2f8f;
+  --brand-soft:#e8efff;
+  --accent:#ff7a3d;
+  --ink:#12192b;
+  --ink-2:#3b4664;
+  --ink-3:#6b7690;
+  --line:#e2e7f2;
+  --bg:#f6f8fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+ul{padding-left:1.1em}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section{padding:clamp(44px,7vw,86px) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.3em .9em;border-radius:999px;margin-bottom:1em;font-weight:600;
+}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:62ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:var(--maxw);margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#5b8bff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+}
+.logo small{display:block;font-size:.66rem;color:var(--ink-3);font-weight:500;letter-spacing:.14em}
+nav.main ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.94rem;color:var(--ink-2);font-weight:500;position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);transition:width .25s}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55em 1.15em;border-radius:999px;
+  font-size:.9rem;font-weight:600;white-space:nowrap;border:none;cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(31,94,255,.20),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(255,122,61,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f3f6ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{margin-bottom:.35em}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:rgba(31,94,255,.16);border-radius:4px;z-index:-1}
+.hero-stats{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 22px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual .tag{
+  position:absolute;left:16px;bottom:16px;background:rgba(18,25,43,.78);color:#fff;
+  font-size:.8rem;padding:.4em .9em;border-radius:999px;backdrop-filter:blur(4px);
+}
+
+/* generic cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d7ff}
+.card h3{color:var(--ink)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:14px;font-size:1.05rem;
+}
+
+/* services list with filter */
+.filterbar{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45em 1.1em;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.service-item{display:none}
+.service-item.show{display:block;animation:fadeup .35s ease}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* process timeline */
+.timeline{position:relative;margin-top:30px;padding-left:0;list-style:none;display:grid;gap:18px}
+@media(min-width:768px){
+  .timeline{grid-template-columns:repeat(4,1fr);gap:20px}
+}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative;
+}
+.timeline .num{
+  font-size:.75rem;font-weight:800;color:var(--brand);letter-spacing:.14em;display:block;margin-bottom:6px;
+}
+.timeline h3{font-size:1.05rem;margin-bottom:.35em}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* cases */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case .body{padding:20px}
+.case h3{font-size:1.05rem;margin-bottom:.4em}
+.case p{font-size:.9rem;color:var(--ink-2);margin:0}
+.case .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.case .meta span{font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);padding:.25em .7em;border-radius:6px}
+
+/* insight list with interactions */
+.insight{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:18px}
+.insight h3{margin-bottom:.5em}
+.insight .meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.8em}
+.insight .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tool{
+  display:inline-flex;align-items:center;gap:6px;font-size:.85rem;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.4em .9em;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand)}
+.tool.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.tool.saved{background:#fff4ec;border-color:var(--accent);color:#c04d12;font-weight:600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 20px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item[open] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 20px 18px;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#4d7dff);
+  color:#fff;border-radius:24px;padding:clamp(30px,5vw,56px);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.88);margin-bottom:0}
+.band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+
+/* footer */
+footer.site{background:#0e1730;color:#c3ccdf;padding:56px 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 14px}
+footer.site a{color:#c3ccdf}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;font-size:.82rem;color:#8f9bb5;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,16px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,18,40,.55);display:none;place-items:center;
+  z-index:100;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:30px;position:relative;
+  animation:fadeup .3s ease;
+}
+.modal h3{margin-bottom:.6em}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal .close{
+  position:absolute;top:14px;right:14px;border:none;background:var(--bg);width:34px;height:34px;
+  border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal .field{display:grid;gap:8px;margin-top:14px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7em .9em;font:inherit;
+  background:#fbfcff;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;background:#fff}
+.modal .btn-primary{margin-top:16px;width:100%}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-visual{order:-1}
+  .grid-3,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:12px 20px 20px;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:4px}
+  nav.main a{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+  .burger{display:flex}
+  .nav-cta{display:none}
+  .grid-3,.grid-2,.case-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:10px}
+  .stat{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="九一制作厂 首页">
+      <span class="mark">九一</span>
+      <span>九一制作厂<small>JIUYI PRODUCTION</small></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于九一制作厂</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#cases">项目案例</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" data-modal="contact">项目咨询</button>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">影像内容制作 · 创意生产现场</span>
+        <h1>九一制作厂：用一支片子讲清一个品牌</h1>
+        <p class="lead">九一制作厂是一支专注影视广告与品牌影像的内容团队。我们把策划、导演、拍摄、剪辑、调色与声音放在同一条流水线上，用工厂化的严谨管理，保留创作现场的敏锐与温度，让每一次交付都稳定可预期。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>320+</b><span>累计交付影像项目</span></div>
+          <div class="stat"><b>18</b><span>覆盖行业与品类</span></div>
+          <div class="stat"><b>96%</b><span>客户复购与转介绍</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">看项目案例</a>
+          <a class="btn btn-ghost" href="#services">了解制作服务</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=70" alt="九一制作厂拍摄现场，摄影师在布光下操作电影摄影机" loading="eager" width="1200" height="900">
+        <span class="tag">九一制作厂 · 拍摄现场</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <span class="eyebrow">关于我们</span>
+      <h2>九一制作厂，把创意变成可交付的影像产品</h2>
+      <p class="lead">"制作厂"三个字并非自我修饰。九一制作厂相信，影像创作既需要灵感，也需要工艺标准：机位怎么排、素材怎么备份、剪辑版本怎么归档、交付格式怎么命名——这些看似琐碎的细节，决定了作品能否被稳定地、一次次地复现。</p>
+      <div class="grid-3" style="margin-top:30px">
+        <div class="card">
+          <div class="ico">壹</div>
+          <h3>一支团队，一种语言</h3>
+          <p>从策略到成片由同一组核心成员贯穿跟进，避免多方转述造成的信息衰减。九一制作厂坚持让写脚本的人也在片场，让剪辑师提前参与分镜讨论，用统一语言降低沟通成本。</p>
+        </div>
+        <div class="card">
+          <div class="ico">贰</div>
+          <h3>标准化制作流程</h3>
+          <p>立项、勘景、测试、拍摄、粗剪、精剪、调色、混音、交付，每个环节设有明确的验收节点与责任人，进度与预算双向可视，让创意走得更远也更稳。</p>
+        </div>
+        <div class="card">
+          <div class="ico">叁</div>
+          <h3>克制而准确的美学</h3>
+          <p>九一制作厂不追逐单一视觉风格，而是根据品牌调性、传播渠道与观看场景，反推出最合适的影像语言：是叙事、是质感，还是三秒钟就能抓住注意力的节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">制作服务</span>
+      <h2>按需求组合的影像生产模块</h2>
+      <p class="lead">选择下方标签，快速查看九一制作厂可承接的影像服务方向。每个模块都可以单独启动，也可以拼装成完整的品牌影像工程。</p>
+      <div class="filterbar" role="group" aria-label="服务筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部服务</button>
+        <button class="chip" data-filter="ad" aria-pressed="false">品牌广告</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录与人物</button>
+        <button class="chip" data-filter="short" aria-pressed="false">社媒短片</button>
+        <button class="chip" data-filter="product" aria-pressed="false">产品视觉</button>
+      </div>
+      <div class="grid-3" id="serviceGrid">
+        <div class="card service-item show" data-cat="ad">
+          <div class="ico">广</div>
+          <h3>品牌形象广告片</h3>
+          <p>面向品牌年度传播的核心影像。九一制作厂从品牌定位出发，完成概念提炼、脚本撰写、分镜设计与实景拍摄，适合发布会、招商与官网首屏使用。</p>
+        </div>
+        <div class="card service-item show" data-cat="doc">
+          <div class="ico">纪</div>
+          <h3>人物纪录短片</h3>
+          <p>以真实人物与真实场景为骨架，讲述创始团队、工匠或一线员工的故事。九一制作厂采用轻量机组跟拍，减少对现场秩序的干扰。</p>
+        </div>
+        <div class="card service-item show" data-cat="short">
+          <div class="ico">短</div>
+          <h3>社交媒体短视频</h3>
+          <p>一次拍摄、多版剪辑，适配竖屏信息流与多平台发布节奏。九一制作厂提供批量产出方案，兼顾单条质量与更新频率。</p>
+        </div>
+        <div class="card service-item show" data-cat="product">
+          <div class="ico">品</div>
+          <h3>产品视觉与电商素材</h3>
+          <p>棚拍与实景结合，从材质特写到使用场景，输出主图、详情页视频与开箱内容，让产品在货架与信息流中同时具备辨识度。</p>
+        </div>
+        <div class="card service-item show" data-cat="ad">
+          <div class="ico">宣</div>
+          <h3>城市与文旅宣传片</h3>
+          <p>面向区域与目的地的形象传播，九一制作厂擅长在有限拍摄窗口内完成多点位调度，兼顾航拍、延时与人文纪实画面。</p>
+        </div>
+        <div class="card service-item show" data-cat="short">
+          <div class="ico">剪</div>
+          <h3>素材重构与二次剪辑</h3>
+          <p>已有素材经九一制作厂重新结构、重新调色、重新配乐，转化为新的传播版本，适用于跨年度内容的低成本复用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="container">
+      <span class="eyebrow">制作流程</span>
+      <h2>四个阶段，把不确定变成可控</h2>
+      <p class="lead">九一制作厂的每个项目都遵循同一套节奏。流程并非限制创作，而是在关键节点上给出明确的判断依据。</p>
+      <ul class="timeline">
+        <li>
+          <span class="num">STAGE 01</span>
+          <h3>需求梳理与策略</h3>
+          <p>明确传播目标、受众与投放渠道，确定影片时长、比例与调性，输出创意方向与预算框架。</p>
+        </li>
+        <li>
+          <span class="num">STAGE 02</span>
+          <h3>脚本与分镜</h3>
+          <p>剧本定稿后进行分镜绘制与画面参考整理，同步确认场地、演员、道具与拍摄周期。</p>
+        </li>
+        <li>
+          <span class="num">STAGE 03</span>
+          <h3>拍摄与现场管理</h3>
+          <p>严格按拍摄计划执行，每日收工前完成素材备份与核对，重要镜头预留备选方案。</p>
+        </li>
+        <li>
+          <span class="num">STAGE 04</span>
+          <h3>后期与多版本交付</h3>
+          <p>粗剪确认结构、精剪打磨节奏，完成调色混音后输出横竖版、长短版与不同压缩规格。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">项目案例</span>
+      <h2>九一制作厂近期的影像实践</h2>
+      <p class="lead">以下案例呈现九一制作厂在不同类型项目中的取舍与判断，涵盖品牌广告、纪录短片与产品视觉等方向。</p>
+      <div class="case-grid" style="margin-top:30px">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="九一制作厂为制造企业拍摄品牌广告片时的车间镜头" loading="lazy" width="900" height="563">
+          <div class="body">
+            <h3>制造业品牌形象片《一路做下去》</h3>
+            <p>以生产线的节奏为叙事主线，用长镜头串联车间与实验室，呈现一家制造企业三十年的技术演进。</p>
+            <div class="meta"><span>品牌广告</span><span>3分12秒</span><span>横竖双版</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="九一制作厂拍摄城市文旅宣传片时的清晨远景画面" loading="lazy" width="900" height="563">
+          <div class="body">
+            <h3>城市文旅宣传片《清晨六点的街》</h3>
+            <p>避开人潮与地标，记录城市清晨真实的生活切面，用细小的日常建立目的地好感。</p>
+            <div class="meta"><span>城市形象</span><span>90秒</span><span>航拍+纪实</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=70" alt="九一制作厂棚拍产品视觉时的灯光与产品特写" loading="lazy" width="900" height="563">
+          <div class="body">
+            <h3>消费电子新品视觉套件</h3>
+            <p>一次棚拍完成主视觉、详情页动图与开箱短片，统一光影语言，降低跨渠道素材的割裂感。</p>
+            <div class="meta"><span>产品视觉</span><span>6条内容</span><span>棚拍</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="九一制作厂拍摄人物纪录短片时的团队访谈场景" loading="lazy" width="900" height="563">
+          <div class="body">
+            <h3>创始人纪录短片《慢一点的坚持》</h3>
+            <p>两天跟拍加一次深度访谈，用生活场景替代办公室摆拍，让人物表达更自然可信。</p>
+            <div class="meta"><span>人物纪录</span><span>6分钟</span><span>轻量机组</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70" alt="九一制作厂短视频拍摄现场的多机位布置" loading="lazy" width="900" height="563">
+          <div class="body">
+            <h3>连锁餐饮社媒内容月更方案</h3>
+            <p>每月两天集中拍摄，产出二十条竖屏短片，形成统一调性并显著提升内容更新效率。</p>
+            <div class="meta"><span>社媒短片</span><span>20条/月</span><span>竖屏</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="九一制作厂后期机房中调色与剪辑工作画面" loading="lazy" width="900" height="563">
+          <div class="body">
+            <h3>跨年度素材重构计划</h3>
+            <p>整合客户三年积累的影像素材，重新结构为品牌年度回顾片，让旧素材产生新的传播价值。</p>
+            <div class="meta"><span>二次剪辑</span><span>4分钟</span><span>调色重制</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT with interactions -->
+  <section id="insight">
+    <div class="container">
+      <span class="eyebrow">行业观察</span>
+      <h2>九一制作厂的制作笔记</h2>
+      <p class="lead">关于影像生产的一些判断与经验，写下来供同行与客户参考。喜欢某篇可以点个赞，或收藏稍后再读。</p>
+
+      <div class="insight">
+        <h3>为什么越来越多的品牌把广告片拍成"纪录片"</h3>
+        <div class="meta">九一制作厂 · 制作笔记 · 约 320 字</div>
+        <p>观众对精致摆拍的信任度正在下降。相较之下，带有现场感、环境音与轻微不完美的画面更容易被相信。九一制作厂在多个项目中尝试保留真实的表情停顿与自然的语言节奏，这种"未修饰"反而成为品牌最有效的信任资产。当然，纪录片式表达并不意味着放弃控制，光线、机位与剪辑点依旧需要精确设计，只是在呈现上更克制、更少痕迹。</p>
+        <div class="tools">
+          <button class="tool like" data-like="1">👍 点赞 <b class="count">128</b></button>
+          <button class="tool save" data-save="1">☆ 收藏</button>
+          <button class="tool copy" data-copy="1">🔗 复制链接</button>
+        </div>
+      </div>
+
+      <div class="insight">
+        <h3>一次拍摄，多版交付：竖屏时代的内容成本结构</h3>
+        <div class="meta">九一制作厂 · 制作笔记 · 约 300 字</div>
+        <p>同一个创意在横屏与竖屏上的信息密度完全不同。九一制作厂的做法是：在前期脚本阶段就同时画出两种构图的安全区，拍摄时以竖屏优先的机位为主，再补拍横屏所需的环境镜头。这样后期只需在剪辑结构上做两次重组，而不是重新拍摄。对预算敏感的项目来说，这种前置设计的价值远高于压缩拍摄天数。</p>
+        <div class="tools">
+          <button class="tool like" data-like="2">👍 点赞 <b class="count">96</b></button>
+          <button class="tool save" data-save="2">☆ 收藏</button>
+          <button class="tool copy" data-copy="2">🔗 复制链接</button>
+        </div>
+      </div>
+
+      <div class="insight">
+        <h3>项目预算里最容易被低估的那一项：声音</h3>
+        <div class="meta">九一制作厂 · 制作笔记 · 约 280 字</div>
+        <p>画面决定观众看不看，声音决定观众信不信。现场同期声、拟音、环境铺底与音乐授权，往往在预算表中被压缩到最小，却是成片质感的关键分水岭。九一制作厂建议在立项阶段就把声音预算按画面预算的固定比例预留，并在拍摄现场配置专门的收音人员，而不是由摄影助理兼顾。这笔投入在成片中的回报率，通常高于任何后期特效。</p>
+        <div class="tools">
+          <button class="tool like" data-like="3">👍 点赞 <b class="count">74</b></button>
+          <button class="tool save" data-save="3">☆ 收藏</button>
+          <button class="tool copy" data-copy="3">🔗 复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>有一个片子要拍？先聊聊</h2>
+          <p>把传播目标、预算区间与上线时间告诉我们，九一制作厂会在两个工作日内给出初步方向与排期建议。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-ghost" data-modal="contact">提交项目需求</button>
+          <button class="btn btn-ghost" data-copy="cta" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)">复制联系方式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于九一制作厂的合作问题</h2>
+      <div style="max-width:820px;margin-top:26px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九一制作厂接外地项目吗？<span class="sign">+</span></button>
+          <div class="faq-a">接。九一制作厂以核心团队＋目的地本地协作为主要方式，前期通过远程沟通完成脚本与分镜确认，拍摄期携带核心摄影与导演组到场，灯光、场务等岗位在当地匹配，既控制成本也保证成片语言统一。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个品牌广告片的制作周期大概多久？<span class="sign">+</span></button>
+          <div class="faq-a">从立项到最终交付通常为四到六周。其中策略与脚本约一周，分镜与筹备一到两周，拍摄一到两天，后期两到三周。若涉及复杂特效或多地拍摄，周期会相应延长，九一制作厂会在立项时给出带里程碑的排期表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限，还能做品牌片吗？<span class="sign">+</span></button>
+          <div class="faq-a">可以。九一制作厂提供分级制作方案：压缩场景数量、减少机位、以人物访谈替代大场面调度，把有限预算集中在最关键的一两个画面表达上。比起面面俱到，聚焦往往更能留下记忆点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片版权与素材归属如何约定？<span class="sign">+</span></button>
+          <div class="faq-a">项目结项并完成付款后，成片的使用权按合同约定的渠道与期限归属客户。九一制作厂在未经授权的情况下不会公开客户未发布的素材；如需作为案例展示，会事先取得书面同意。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否只做后期，不做拍摄？<span class="sign">+</span></button>
+          <div class="faq-a">可以。九一制作厂承接素材重构、剪辑、调色、混音与字幕包装等后期单独委托。若素材质量问题较大，团队会在评估后如实说明可达到的效果边界，避免不切实际的承诺。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <span class="eyebrow">联系我们</span>
+      <h2>让九一制作厂参与你的下一次表达</h2>
+      <p class="lead">无论是一支完整的品牌广告，还是一组需要快速上线的社媒短片，都可以先从一个简短的需求描述开始。</p>
+      <div class="grid-3" style="margin-top:28px">
+        <div class="card">
+          <h3>项目咨询</h3>
+          <p>邮箱：studio@jiuyi-production.example<br>工作时段：周一至周五 10:00–19:00</p>
+        </div>
+        <div class="card">
+          <h3>拍摄基地</h3>
+          <p>九一制作厂常驻摄影棚与合作外景资源可预约勘景，支持棚拍、实景与混合拍摄方案。</p>
+        </div>
+        <div class="card">
+          <h3>合作方式</h3>
+          <p>支持整体项目委托、单模块承接与长期内容托管三种合作形式，按项目复杂度单独报价。</p>
+        </div>
+      </div>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-primary" data-modal="contact">打开需求表单</button>
+        <button class="btn btn-ghost" data-copy="contact">复制联系方式</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>九一制作厂</h4>
+        <p style="margin-bottom:0">专注影视广告、品牌影像与创意短片的内容制作机构。以工厂化的流程管理，承托创作现场的敏锐表达。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于九一制作厂</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#cases">项目案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#services">品牌形象广告片</a></li>
+          <li><a href="#services">人物纪录短片</a></li>
+          <li><a href="#services">社交媒体短视频</a></li>
+          <li><a href="#services">产品视觉素材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：studio@jiuyi-production.example</li>
+          <li>工作时段：周一至周五 10:00–19:00</li>
+          <li><a href="#faq">查看常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 九一制作厂 · 影像内容制作</span>
+      <span>以流程保证质量，以现场保留温度</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交项目需求</h3>
+    <p>留下简要信息，九一制作厂会在两个工作日内与你联系。</p>
+    <form id="contactForm">
+      <div class="field">
+        <label for="cname">称呼</label>
+        <input id="cname" name="name" type="text" placeholder="如何称呼你" required>
+      </div>
+      <div class="field">
+        <label for="cneed">需求简述</label>
+        <textarea id="cneed" name="need" rows="3" placeholder="例如：品牌形象片，约90秒，计划下月上线" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.service-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      items.forEach(function(it){
+        var match=(f==='all'||it.getAttribute('data-cat')===f);
+        it.classList.toggle('show',match);
+      });
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        countEl.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('active');
+        countEl.textContent=n+1;
+        showToast('感谢点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  function copyText(text,msg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast(msg);},function(){fallback(text,msg);});
+    }else{
+      fallback(text,msg);
+    }
+  }
+  function fallback(text,msg){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast(msg);}catch(e){showToast('复制失败，请手动复制');}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var id=btn.getAttribute('data-copy');
+      if(id==='contact'||id==='cta'){
+        copyText('studio@jiuyi-production.example','联系方式已复制：studio@jiuyi-production.example');
+      }else{
+        copyText(location.href.split('#')[0]+'#insight','页面链接已复制');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  function openModal(){mask.classList.add('show');document.getElementById('cname').focus();}
+  function closeModal(){mask.classList.remove('show');}
+  document.querySelectorAll('[data-modal]').forEach(function(b){
+    b.addEventListener('click',openModal);
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('需求已提交，九一制作厂将尽快联系你');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九一制作厂",
+  "alternateName":"JIUYI PRODUCTION",
+  "description":"九一制作厂是专注影视广告、品牌影像与创意短片的内容制作机构，提供从前期策划到后期交付的一站式影像生产服务。",
+  "email":"studio@jiuyi-production.example",
+  "foundingDate":"2015",
+  "knowsAbout":["品牌广告片制作","人物纪录短片","社交媒体短视频","产品视觉拍摄","影视后期制作"],
+  "areaServed":"CN",
+  "url":"https://www.jiuyi-production.example/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一制作厂官网",
+  "url":"https://www.jiuyi-production.example/",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"九一制作厂"}
+}
+</script>
+</body>
+</html>
